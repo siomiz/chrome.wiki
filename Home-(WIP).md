@@ -13,3 +13,9 @@
 
     [<img width="300" alt="remmina config 1" src="https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina1.jpg">](https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina1.jpg)
     [<img width="300" alt="remmina config 2" src="https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina2.jpg">](https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina2.jpg)
+
+3.    Chrome リモートデスクトップ(ホスト)の設定
+    * この VNC 経由で設定するプロフィールは Chrome リモートデスクトップを設定するためだけに必要なものです
+    * Google アカウントに紐付けする必要はありますが、同期(Sync)はしないことをおすすめします
+
+    1. 最初のスクリーンで紐付け用 Google アカウントにログイン
