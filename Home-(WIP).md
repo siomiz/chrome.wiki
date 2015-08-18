@@ -1,11 +1,14 @@
 ## VNC 経由で下準備(初回のみ必要)
 
+Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
+
 1.    ホスト上で Chrome プロフィールを作成する準備
     * VNC サーバーにはパスワードを設定していないので、間違って `-p 5900:5900` としないこと！
 
          `$ docker run -d -p 127.0.0.1:5900:5900 --name chrome-profile siomiz/chrome`
 
 2.    VNC over SSH で `chrome-profile` に接続
+    * 例: Ubuntu 上 Reminna
     * Protocol を VNC - Virtual Network Computing に
     * Server は、もちろんホストサーバーを指定
     * Color depth は High color 以上
