@@ -23,7 +23,16 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
     * この VNC 経由で設定するプロフィールは Chrome リモートデスクトップを設定するためだけに必要なものです。Google アカウントに紐付けする必要はありますが、同期(Sync)はしないことをおすすめします。(リモートデスクトップ経由は別のインスタンスになります)
 
     1. 最初のスクリーンで紐付け用 Google アカウントにログイン
+    2. Chrome ウェブストアから Google リモートデスクトップ を「Chrome に追加」> Add(Omnibar に "chrome remote desktop")
+    3. 新規タブ > Apps (左上) > Chrome Remote Desktop
+    4. My Computers > Get started > Enable remote connections
+    5. 6 桁以上の PIN を設定。カーソルがあるのに入力を受け付けない場合、バックグラウンドになっている Chrome のすべてのタブを閉じてください。(原因は確認中です)
+    6. "Remote connections for this computer have been enabled." と出れば完了です。VNC 接続を切断します
 
 4.    `chrome-profile` を停止
 
     `$ docker stop chrome-profile`
+
+## Chrome リモートデスクトップ経由で Chrome に接続
+
+    $ docker run -d --volumes-from chrome-profile siomiz/chrome /crdonly
