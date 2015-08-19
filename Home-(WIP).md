@@ -23,3 +23,7 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
     * この VNC 経由で設定するプロフィールは Chrome リモートデスクトップを設定するためだけに必要なものです。Google アカウントに紐付けする必要はありますが、同期(Sync)はしないことをおすすめします。(リモートデスクトップ経由は別のインスタンスになります)
 
     1. 最初のスクリーンで紐付け用 Google アカウントにログイン
+
+4.    `chrome-profile` を停止
+
+    `$ docker stop chrome-profile`
