@@ -11,7 +11,7 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
     * 例: Ubuntu 上 Reminna
     * Protocol を VNC - Virtual Network Computing に
     * Server は、もちろんホストサーバーを指定
-    * Color depth は High color 以上
+    * **Color depth は High color 以上** (256 のままだと接続できません)
     * Enable SSH tunnel
     * Tunnel via loopback address
     * SSH Authentication の設定も忘れずに
