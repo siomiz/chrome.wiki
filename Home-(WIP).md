@@ -27,7 +27,8 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
     3. 新規タブ > Apps (左上) > Chrome Remote Desktop
     4. My Computers > Get started > Enable remote connections
     5. 6 桁以上の PIN を設定。カーソルがあるのに入力を受け付けない場合、バックグラウンドになっている Chrome のすべてのタブを閉じてください。(原因は確認中です)
-    6. "Remote connections for this computer have been enabled." と出れば完了です。VNC 接続を切断します
+    6. "Remote connections for this computer have been enabled." と出れば完了です。
+    OK を押し、必要ならばマシン名を変更後、VNC 接続を切断します
 
 4.    `chrome-profile` を停止
 
@@ -36,3 +37,5 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
 ## Chrome リモートデスクトップ経由で Chrome に接続
 
     $ docker run -d --volumes-from chrome-profile siomiz/chrome /crdonly
+
+紐付けされた Google アカウントのコンピューター一覧に、先ほど設定したマシンが表示されます。
