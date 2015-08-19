@@ -12,8 +12,8 @@ Docker ホストへの SSH 及び VNC over SSH 接続が必要です。
     * Protocol を VNC - Virtual Network Computing に
     * Server は、もちろんホストサーバーを指定
     * **Color depth は High color 以上** (256 のままだと接続できません)
-    * Enable SSH tunnel
-    * Tunnel via loopback address
+    * ☑ Enable SSH tunnel
+    * ☑ Tunnel via loopback address
     * SSH Authentication の設定も忘れずに
 
     [<img width="300" alt="remmina config 1" src="https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina1.jpg">](https://raw.githubusercontent.com/siomiz/chrome/wiki/wiki/remmina1.jpg)
