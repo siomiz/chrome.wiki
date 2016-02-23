@@ -3,7 +3,7 @@
 A "VNC over SSH" connection to your Docker host is required.
 
 1.    To create a Chrome profile on the host:
-    * The VNC server in this image do not have a password; do not run with `-p 5900:5900`!
+    * The VNC server in this image does not have a password; do not run with `-p 5900:5900`!
 
          `$ docker run -d -p 127.0.0.1:5900:5900 --name chrome-profile siomiz/chrome`
 
